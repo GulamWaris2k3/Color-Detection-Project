@@ -35,7 +35,7 @@ def main():
     
     # 1. Parse command-line arguments
     parser = argparse.ArgumentParser(description="Color Detection using OpenCV")
-    parser.add_argument("--image", required=True, help="Path to the input image file")
+    parser.add_argument("--image", default="sample.jpg", help="Path to the input image file")
     args = parser.parse_args()
 
     # 2. Load the image
